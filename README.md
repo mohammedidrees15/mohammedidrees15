@@ -1,10 +1,16 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=220&section=header&text=Mohammed%20Idrees&fontSize=45&fontColor=ffffff&animation=fadeIn&desc=Software%20Engineering%20%7C%20AI%20%26%20Data%20Science&descAlignY=65)
+<h1 align="center">MOHAMMED IDREES</h1>
+
+<h3 align="center">
+Software Engineering | Artificial Intelligence & Data Science
+</h3>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=818CF8&center=true&vCenter=true&width=600&lines=Software+Engineering;AI+%26+Data+Science;Building+Intelligent+Systems;Learn.+Build.+Innovate.)](https://readme-typing-svg.demolab.com/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=818CF8&center=true&vCenter=true&width=600&lines=Software+Engineering;Artificial+Intelligence;Building+Intelligent+Systems;Learn.+Build.+Innovate.)](https://readme-typing-svg.demolab.com/)
 
 </div>
+
+---
 
 ## About Me
 
@@ -48,22 +54,10 @@
 
 ---
 
-## GitHub Statistics
+<h3 align="center">
+Consistency. Focus. Commitment.
+</h3>
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mohammedidrees15&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-
-<img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohammedidrees15&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-
-</div>
-
----
-
-<div align="center">
-
-*"Consistency. Focus. Commitment."*
-
-</div>
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=120&section=footer)
+<p align="center">
+Learn relentlessly. Build purposefully. Improve continuously.
+</p>
