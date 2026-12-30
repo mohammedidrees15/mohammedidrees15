@@ -6,15 +6,7 @@ Software Engineering · Artificial Intelligence · Data Science
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=BB9AF7&center=true&vCenter=true&width=650&lines=Aspiring+Software+Engineer;Full+Stack+Developer;Artificial+Intelligence+Enthusiast;Building+Intelligent+Systems;Turning+Ideas+Into+Reality;Learn.+Build.+Innovate." alt="Animated Introduction"/>
-
-</div>
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=mohammedidrees15&label=PROFILE+VIEWS&color=7aa2f7&style=flat-square)
-![GitHub followers](https://img.shields.io/github/followers/mohammedidrees15?label=FOLLOWERS&style=flat-square&color=bb9af7&labelColor=1a1b26)
-![GitHub stars](https://img.shields.io/github/stars/mohammedidrees15?label=STARS&style=flat-square&color=e0af68&labelColor=1a1b26)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=FE428E&center=true&vCenter=true&width=650&lines=Aspiring+Software+Engineer;Full+Stack+Developer;Artificial+Intelligence+Enthusiast;Building+Intelligent+Systems;Turning+Ideas+Into+Reality;Learn.+Build.+Innovate." alt="Animated Introduction"/>
 
 </div>
 
@@ -23,13 +15,10 @@ Software Engineering · Artificial Intelligence · Data Science
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech in Artificial Intelligence & Data Science — Class of 2027.
-- 💻 Passionate about Software Engineering and Full Stack Development.
-- 🧠 Exploring Artificial Intelligence, Machine Learning and Generative AI.
-- 🚀 Building practical applications that solve real-world problems.
-- 📚 Currently learning Data Structures, Algorithms and System Design.
-- 🌱 Interested in scalable systems, intelligent applications and open source.
-- 🎯 Open to Software Engineering and AI/ML internship opportunities.
-- 📍 Chennai, India.
+- 💻 Passionate about Software Engineering and AI.
+- 🚀 Building full-stack applications and intelligent systems.
+- 📚 Currently learning DSA and System Design.
+- 🎯 Open to Software Engineering and AI/ML internships.
 
 ---
 
@@ -37,7 +26,7 @@ Software Engineering · Artificial Intelligence · Data Science
 
 ### Programming Languages
 
-[![Languages](https://skillicons.dev/icons?i=python,java,js,cpp&theme=dark)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=python,js&theme=dark)](https://skillicons.dev)
 
 ### Frontend Development
 
@@ -47,10 +36,10 @@ Software Engineering · Artificial Intelligence · Data Science
 
 [![Backend](https://skillicons.dev/icons?i=nodejs,express&theme=dark)](https://skillicons.dev)
 
-![REST API](https://img.shields.io/badge/REST_API-1a1b26?style=for-the-badge&logo=fastapi&logoColor=7DCFFF)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-1a1b26?style=for-the-badge&logo=socketdotio&logoColor=BB9AF7)
-![WebRTC](https://img.shields.io/badge/WebRTC-1a1b26?style=for-the-badge&logo=webrtc&logoColor=7AA2F7)
-![JWT](https://img.shields.io/badge/JWT-1a1b26?style=for-the-badge&logo=jsonwebtokens&logoColor=BB9AF7)
+![REST API](https://img.shields.io/badge/REST_API-1A1B26?style=for-the-badge&logo=fastapi&logoColor=00D9FF)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-1A1B26?style=for-the-badge&logo=socketdotio&logoColor=FE428E)
+![WebRTC](https://img.shields.io/badge/WebRTC-1A1B26?style=for-the-badge&logo=webrtc&logoColor=BB9AF7)
+![JWT](https://img.shields.io/badge/JWT-1A1B26?style=for-the-badge&logo=jsonwebtokens&logoColor=F8D847)
 
 ### Databases
 
@@ -60,12 +49,11 @@ Software Engineering · Artificial Intelligence · Data Science
 
 [![AI](https://skillicons.dev/icons?i=python,sklearn&theme=dark)](https://skillicons.dev)
 
-![NumPy](https://img.shields.io/badge/NumPy-1a1b26?style=for-the-badge&logo=numpy&logoColor=7DCFFF)
-![Pandas](https://img.shields.io/badge/Pandas-1a1b26?style=for-the-badge&logo=pandas&logoColor=BB9AF7)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-1a1b26?style=for-the-badge&logoColor=7AA2F7)
-![Seaborn](https://img.shields.io/badge/Seaborn-1a1b26?style=for-the-badge&logoColor=7DCFFF)
-![Gemini](https://img.shields.io/badge/Gemini_API-1a1b26?style=for-the-badge&logo=googlegemini&logoColor=BB9AF7)
-![NLP](https://img.shields.io/badge/NLP-1a1b26?style=for-the-badge&logoColor=7AA2F7)
+![NumPy](https://img.shields.io/badge/NumPy-1A1B26?style=for-the-badge&logo=numpy&logoColor=00D9FF)
+![Pandas](https://img.shields.io/badge/Pandas-1A1B26?style=for-the-badge&logo=pandas&logoColor=FE428E)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-1A1B26?style=for-the-badge&color=414868)
+![Seaborn](https://img.shields.io/badge/Seaborn-1A1B26?style=for-the-badge&color=414868)
+![NLP](https://img.shields.io/badge/NLP-1A1B26?style=for-the-badge&color=414868)
 
 ### Developer Tools & Platforms
 
@@ -73,9 +61,9 @@ Software Engineering · Artificial Intelligence · Data Science
 
 ### Data Analytics & Visualization
 
-![Power BI](https://img.shields.io/badge/Power_BI-1a1b26?style=for-the-badge&logo=powerbi&logoColor=E0AF68)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-1a1b26?style=for-the-badge&logo=microsoftexcel&logoColor=9ECE6A)
-![SQL](https://img.shields.io/badge/SQL-1a1b26?style=for-the-badge&logo=mysql&logoColor=7DCFFF)
+![Power BI](https://img.shields.io/badge/Power_BI-1A1B26?style=for-the-badge&logo=powerbi&logoColor=F8D847)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-1A1B26?style=for-the-badge&logo=microsoftexcel&logoColor=9ECE6A)
+![SQL](https://img.shields.io/badge/SQL-1A1B26?style=for-the-badge&logo=mysql&logoColor=00D9FF)
 
 ---
 
@@ -83,18 +71,13 @@ Software Engineering · Artificial Intelligence · Data Science
 
 | Project | Description | Technologies |
 |:--------|:------------|:-------------|
-| [**CodeMentor**](https://github.com/mohammedidrees15/CodeMentor) | Real-time collaborative code editor with video calling and chat | React, Node.js, WebRTC, Socket.IO, Supabase |
+| [**CodeMentor**](https://github.com/mohammedidrees15/CodeMentor) | Real-time collaborative code editor with video calling and live chat | React, Node.js, WebRTC, Socket.IO, Supabase |
 | [**ConnectX**](https://github.com/mohammedidrees15/ConnectX) | Real-time messaging platform with private and public conversations | MERN, Socket.IO, JWT |
-| [**ResumeFit**](https://github.com/mohammedidrees15/ResumeFit) | AI-powered resume analysis and job description matching | React, Node.js, MongoDB, Gemini API |
-| **Nexora AI** | AI chatbot with streaming responses and conversation history | Next.js, Express, MongoDB, Gemini API |
-| **OneDeck** | Digital discovery dashboard for AI tools, learning resources and opportunities | MERN, Google OAuth |
-| **ReflectEQ** | Final-year project exploring emotion classification from text | Python, NLP, Machine Learning |
-| **HostelCare** | Digital hostel complaint management and tracking system | JavaScript, Firebase |
-| **StockLink** | Supplier and retailer marketplace concept | Full Stack Development |
+| [**Nexora AI**](https://github.com/mohammedidrees15/Nexora-AI) | AI chatbot with streaming responses, authentication and conversation history | Next.js, Express, MongoDB, Gemini API |
 
 <div align="center">
 
-[![Explore Repositories](https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-1a1b26?style=for-the-badge&logo=github&logoColor=BB9AF7)](https://github.com/mohammedidrees15?tab=repositories)
+[![Explore Repositories](https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-1A1B26?style=for-the-badge&logo=github&logoColor=FE428E)](https://github.com/mohammedidrees15?tab=repositories)
 
 </div>
 
@@ -104,13 +87,12 @@ Software Engineering · Artificial Intelligence · Data Science
 
 <div align="center">
 
-![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-1a1b26?style=for-the-badge&logo=leetcode&logoColor=E0AF68)
-![System Design](https://img.shields.io/badge/System_Design-1a1b26?style=for-the-badge&logo=diagramsdotnet&logoColor=7AA2F7)
-![AI](https://img.shields.io/badge/Generative_AI-1a1b26?style=for-the-badge&logo=googlegemini&logoColor=BB9AF7)
+![DSA](https://img.shields.io/badge/Data_Structures_%26_Algorithms-1A1B26?style=for-the-badge&logo=leetcode&logoColor=F8D847)
+![System Design](https://img.shields.io/badge/System_Design-1A1B26?style=for-the-badge&logo=diagramsdotnet&logoColor=FE428E)
+![Backend](https://img.shields.io/badge/Backend_Engineering-1A1B26?style=for-the-badge&logo=nodedotjs&logoColor=9ECE6A)
 
-![Backend](https://img.shields.io/badge/Backend_Engineering-1a1b26?style=for-the-badge&logo=nodedotjs&logoColor=9ECE6A)
-![Cloud](https://img.shields.io/badge/Cloud_Computing-1a1b26?style=for-the-badge&logo=icloud&logoColor=7DCFFF)
-![Open Source](https://img.shields.io/badge/Open_Source-1a1b26?style=for-the-badge&logo=opensourceinitiative&logoColor=9ECE6A)
+![Cloud](https://img.shields.io/badge/Cloud_Computing-1A1B26?style=for-the-badge&logo=icloud&logoColor=00D9FF)
+![Open Source](https://img.shields.io/badge/Open_Source-1A1B26?style=for-the-badge&logo=opensourceinitiative&logoColor=BB9AF7)
 
 </div>
 
@@ -121,7 +103,6 @@ Software Engineering · Artificial Intelligence · Data Science
 - Software Engineering
 - Full Stack Web Development
 - Artificial Intelligence & Machine Learning
-- Generative AI & Large Language Models
 - Backend Engineering
 - System Design & Scalable Architecture
 - Developer Tools & Automation
@@ -129,21 +110,11 @@ Software Engineering · Artificial Intelligence · Data Science
 
 ---
 
-## 🔥 Coding Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=mohammedidrees15&theme=tokyonight&hide_border=true&background=1A1B26&ring=BB9AF7&fire=7DCFFF&currStreakLabel=BB9AF7&sideLabels=7AA2F7&dates=A9B1D6&currStreakNum=C0CAF5&sideNums=C0CAF5" alt="GitHub Streak" width="75%"/>
-
-</div>
-
----
-
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammedidrees15&bg_color=1a1b26&color=bb9af7&line=7aa2f7&point=7dcfff&area_color=414868&area=true&hide_border=true&radius=12" alt="GitHub Activity Graph" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohammedidrees15&bg_color=1A1B26&color=FE428E&line=BB9AF7&point=00D9FF&area_color=FE428E&area=true&hide_border=true&radius=12&custom_title=Contribution%20Activity" alt="GitHub Activity Graph" width="100%"/>
 
 </div>
 
@@ -154,13 +125,13 @@ Software Engineering · Artificial Intelligence · Data Science
 <div align="center">
 
 <a href="https://github.com/mohammedidrees15">
-<img src="https://img.shields.io/badge/GitHub-1a1b26?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-1A1B26?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/mohammedidrees01/">
-<img src="https://img.shields.io/badge/LinkedIn-1a1b26?style=for-the-badge&logo=linkedin&logoColor=7AA2F7" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-1A1B26?style=for-the-badge&logo=linkedin&logoColor=00D9FF" alt="LinkedIn"/>
 </a>
 <a href="mailto:idreesmohammed632@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-1a1b26?style=for-the-badge&logo=gmail&logoColor=F7768E" alt="Gmail"/>
+<img src="https://img.shields.io/badge/Gmail-1A1B26?style=for-the-badge&logo=gmail&logoColor=FE428E" alt="Gmail"/>
 </a>
 
 </div>
@@ -169,7 +140,7 @@ Software Engineering · Artificial Intelligence · Data Science
 
 <div align="center">
 
-Open to internships, collaborations, innovative projects and learning opportunities.
+Open to internships, collaborations and innovative projects.
 
 </div>
 
@@ -177,17 +148,17 @@ Open to internships, collaborations, innovative projects and learning opportunit
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1500&color=7DCFFF&center=true&vCenter=true&width=600&lines=Consistency.+Focus.+Commitment.;Learn+Relentlessly.;Build+Purposefully.;Improve+Continuously.;Vincere+Seipsum." alt="Closing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1500&color=BB9AF7&center=true&vCenter=true&width=600&lines=Consistency.+Focus.+Commitment.;Learn+Relentlessly.;Build+Purposefully.;Improve+Continuously.;Vincere+Seipsum." alt="Closing Animation"/>
 
 <br>
 
-**VINCERE SEIPSUM**
+### VINCERE SEIPSUM
 
 *To conquer oneself.*
 
 <br>
 
-![Made with Passion](https://img.shields.io/badge/BUILT_WITH-CURIOSITY-1a1b26?style=for-the-badge&labelColor=414868&color=BB9AF7)
-![Always Learning](https://img.shields.io/badge/STATUS-ALWAYS_LEARNING-1a1b26?style=for-the-badge&labelColor=414868&color=7AA2F7)
+![Built with Curiosity](https://img.shields.io/badge/BUILT_WITH-CURIOSITY-FE428E?style=for-the-badge&labelColor=1A1B26)
+![Always Learning](https://img.shields.io/badge/STATUS-ALWAYS_LEARNING-BB9AF7?style=for-the-badge&labelColor=1A1B26)
 
 </div>
